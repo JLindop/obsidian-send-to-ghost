@@ -1,0 +1,28 @@
+services:
+  ghost:
+    image: ghost:6
+    depends_on: [mariadb]
+    volumes:
+      - ./Data/Ghost:/var/lib/ghost/content
+    restart: always
+    ports:
+      - 3003:2368
+    environment:
+      # see https://ghost.org/docs/config/#configuration-options
+      # this url value is just an example, and is likely wrong for your environ>
+      url: http://localhost:3003
+
+      database__client: mysql
+      database__connection__host: mariadb
+      database__connection__user: root
+      database__connection__password: '5ZC1yiFFHr6Fu3C108rX'
+      database__connection__database: 'ghost_log'
+      security__staffDeviceVerification: false
+      privacy__useIndexNow: false
+  mariadb:
+    image: mariadb
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: 5ZC1yiFFHr6Fu3C108rX
+    volumes:
+      - ./Data/MariaDB:/var/lib/mysql

@@ -1,9 +1,9 @@
 {
 	"id": "send-to-ghost",
 	"name": "Send to Ghost",
-	"version": "1.0.6",
-	"minAppVersion": "0.12.0",
-	"description": "Send and publish notes to your Ghost blog with a single click",
+	"version": "2.0.0",
+	"minAppVersion": "1.13.0",
+	"description": "Send and publish notes to your Ghost site.",
 	"author": "John Lindop",
-	"isDesktopOnly": true
+	"isDesktopOnly": false
 }

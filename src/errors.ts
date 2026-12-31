@@ -1,0 +1,20 @@
+export enum SendToGhostError {
+	jwtInvalidHex = "The supplied key can't be converted to binary because it's not a valid hexidecimal.",
+	titleNotSpecified = "The note property 'post-title' was not present and automatically inferring the post title is disabled",
+	firstHeadingNotPresent = "Tried to infer the post title from the first heading of the note, and none was found.",
+	noFileInNote = "The current note doesn't appear to have any file assocated with it.",
+	unauthorised = "Your credentials were rejected by Ghost (Error 401)",
+	forbidden = "You do not have permission to create Ghost posts (Error 403)",
+	unsupportedMediaType = "That media type is unsupported (Error 415)",
+	invalidAccessToken = "The supplied access token is not valid.",
+	useCreate = "Use the create() method to create this class, not a constructor.",
+	noteTooOld = "This note's Ghost post has been updated since it last sent to Ghost.",
+	featuredImagePathInvalid = "You have set featured-image to a local path which does not exist inside your vault",
+	featuredImageIsNotImage = "The featured-image property points to a file that is not an image.",
+	emptyUrl = "Please specify your Ghost site's URL in Send to Ghost's settings",
+	emptyAdminToken = "Please add a Secret containing your Staff Access Token or Admin API Key in Send to Ghost's settings",
+	imageNotFound = "was detected as a local image but was not found in your vault. Aborting...",
+	imageRejected = "Image rejected by Ghost: ",
+	noteNotSent = "This note does not seem to have been sent to Ghost",
+	emptyMarkdownView = "You don't seem to be looking at a Markdown note"
+}
