@@ -1,0 +1,18 @@
+{
+  "clips" : [
+    {
+      "content" : "new Setting(containerEl)\n.setName(\"${:Name}\")\n.setDesc(\"${:Description}\")\n.${:type}((${:type}) => \n\ttext\n\t\t.setPlaceholder(\"${:placeholder}\")\n\t\t.setValue(this.plugin.settings.${:setting})\n\t\t.onChange(async (value) => {\n\t\t\tthis.plugin.settings.${:setting} = value;\n\t\t\tawait this.plugin.saveSettings();\n\t\t  })\n)",
+      "name" : "Add Obsidian Setting",
+      "scope" : "editor",
+      "syntax" : "typescript",
+      "trigger" : "§setting"
+    },
+    {
+      "content" : "new Setting(containerEl)\n.setName(\"${:Name}\")\n.setDesc(\"${:Description}\")\n.addToggle((toggle) => \n\ttoggle\n\t\t.setValue(this.plugin.settings.${:Setting})\n\t\t.onChange(async (value) => {\n\t\t\tthis.plugin.settings.${:Setting} = value\n\t\t})\n)",
+      "name" : "Obsidian Toggle Setting",
+      "scope" : "editor",
+      "syntax" : "typescript",
+      "trigger" : "§toggleSetting"
+    }
+  ]
+}
